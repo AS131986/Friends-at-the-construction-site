@@ -9,11 +9,11 @@
 | 03 | Игра в мяч | EN | — |
 | 04 | Прыгающая дорога | EN | — |
 | 05 | Самая большая горка | EN | — |
-| 08 | Бесплатная автомойка?! | RU | TikTok |
-| 09 | А может, перепрыгнем? | RU | TikTok |
-| 10 | Строим фонтан! | RU | TikTok, Instagram Reels, Facebook |
-| 11 | Гараж для Макса | RU | TikTok |
-| 12 | Твист застрял в снегу | RU | — |
+| 08 | Бесплатная автомойка?! | RU | TikTok, [RUTUBE](https://rutube.ru/shorts/15a320c8d6c286ed0eed7f93d04eed79/) |
+| 09 | А может, перепрыгнем? | RU | TikTok, [RUTUBE](https://rutube.ru/shorts/4817bd92258acc9b617a3a62fd22dbec/) |
+| 10 | Строим фонтан! | RU | TikTok, Instagram Reels, Facebook, [RUTUBE](https://rutube.ru/shorts/ba0aca59d52856d4d9b3a735a7ba8bd7/) |
+| 11 | Гараж для Макса | RU | TikTok, [RUTUBE](https://rutube.ru/shorts/b76175e7d84d4e07a0ba4fb2f39296cd/) |
+| 12 | Твист застрял в снегу | RU | [RUTUBE](https://rutube.ru/shorts/fb83645e81f0eb5344d34a0fd2c73c3e/) |
 
 ## 01. Твист застрял!
 
