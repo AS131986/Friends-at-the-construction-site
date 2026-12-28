@@ -22,7 +22,7 @@
 - [Характеры](outputs/Project_update_v1_4/Characters_user_revision.txt).
 - [Семь индивидуальных эталонов](outputs/Character_appearance_masters_v4/).
 - [Актуальные листы эмоций и экран Техно](outputs/Character_update_v2/).
-- [Два состояния опор Вышика](outputs/Character_mechanics_update_v1/).
+- Вышик v12 — [опоры убраны](outputs/Character_appearance_masters_v4/06_Vyshik_master.png) · [опоры выставлены](outputs/Character_appearance_masters_v4/06b_Vyshik_deployed.png) · [оба положения](outputs/Character_mechanics_update_v1/Vyshik_two_states.png).
 - [Актуальная база v13](outputs/Base_vyshik_roof_aligned_v2/Base_v13_approved_roof_3840x2160.png).
 - [Оригиналы фотографий в боксах](outputs/Base_and_script_v3/Photos_fixed/).
 - [Последовательность первой сцены](outputs/Scene_01_sequence_v3/).
